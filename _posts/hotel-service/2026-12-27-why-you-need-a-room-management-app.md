@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Why you need a room management app
+title: Why You Need a Room Management App
 description: Is Your Hotel Room Management a Hot Mess? Time to Upgrade!
 ---
 
